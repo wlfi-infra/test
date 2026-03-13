@@ -1,3 +1,3 @@
-# WLFI Public One-Click Release Assets
+# Public One-Click Release Assets
 
-This repository hosts public release assets for WLFI one-click installer distribution.
+This repository hosts public release assets for one-click installer distribution.
